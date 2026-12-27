@@ -2,11 +2,13 @@
 
 Pika Go! is an action-packed 2D platformer built with **Python** and **Pygame**. Navigate through levels, defeat enemies, and collect flowers to win!
 
+https://github.com/sandosaa/pika-go/blob/main/assets/videos/video.mp4?raw=true
+
 ##  Features
 
 - **Smooth Platforming:** Responsive controls with gravity, jumping, and collision detection.
 - **Dynamic Camera:** A custom camera system that keeps the player centered on the screen.
-- **Combat System:** Shoot bullets to defeat various enemies like Bats and Worms[cite: 10, 13].
+- **Combat System:** Shoot bullets to defeat various enemies like Bats and Worms.
 - **Health Management:** A visual health bar using heart sprites that reflect current player health.
 - **Animated Sprites:** Fully animated characters and enemies for an immersive experience.
 - **Level Loading:** Integration with Tiled Map Editor (.tmx files) for complex level designs.
