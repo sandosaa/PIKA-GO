@@ -2,7 +2,7 @@
 
 Pika Go! is an action-packed 2D platformer built with **Python** and **Pygame**. Navigate through levels, defeat enemies, and collect flowers to win!
 
-https://github.com/sandosaa/pika-go/blob/main/assets/videos/video.mp4?raw=true
+![Demo](assets/videos/video.gif)
 
 ##  Features
 
